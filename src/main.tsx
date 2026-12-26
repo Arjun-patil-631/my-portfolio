@@ -313,12 +313,12 @@ function App() {
           <Wave dark />
           <div className="container section next-inner">
             <Reveal><div className="section-label">05 / WHAT’S NEXT</div></Reveal>
-            <Reveal delay={70}><div className="section-heading"><h2>Still becoming better<span>.</span></h2><p>I’m interested in what happens when learning turns into something people can actually use.</p></div></Reveal>
+            <Reveal delay={70}><div className="section-heading"><h2>More curious. More capable<span>.</span></h2><p>My next step is about going deeper: stronger engineering fundamentals, better products, and meaningful open-source contributions.</p></div></Reveal>
             <div className="next-grid">
               <Reveal delay={100}><ProgressCard title="Open-source contributions" status="LEARNING IN PUBLIC" body="Learning how established projects work and preparing to contribute useful, well-tested improvements." /></Reveal>
               <Reveal delay={180}><ProgressCard title="AI-powered applications" status="BUILDING" body="Building reliable applications where AI solves a real user problem, not just adds a feature." /></Reveal>
             </div>
-            <Reveal delay={240}><div className="quote-block"><span>“</span><p>Build. Learn. Repeat.</p><small>— the process matters</small></div></Reveal>
+            <Reveal delay={240}><div className="quote-block"><span>“</span><p>Build. Learn. Repeat.</p><small>— progress through practice</small></div></Reveal>
           </div>
         </section>
 
