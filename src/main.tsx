@@ -315,8 +315,8 @@ function App() {
             <Reveal><div className="section-label">05 / WHAT’S NEXT</div></Reveal>
             <Reveal delay={70}><div className="section-heading"><h2>Still becoming better<span>.</span></h2><p>I’m interested in what happens when learning turns into something people can actually use.</p></div></Reveal>
             <div className="next-grid">
-              <Reveal delay={100}><ProgressCard title="Open-source contributions" status="LEARNING IN PUBLIC" progress={0} body="Learning how established projects work and preparing to contribute useful, well-tested improvements." /></Reveal>
-              <Reveal delay={180}><ProgressCard title="AI-powered applications" status="BUILDING" progress={0} body="Building reliable applications where AI solves a real user problem, not just adds a feature." /></Reveal>
+              <Reveal delay={100}><ProgressCard title="Open-source contributions" status="LEARNING IN PUBLIC" body="Learning how established projects work and preparing to contribute useful, well-tested improvements." /></Reveal>
+              <Reveal delay={180}><ProgressCard title="AI-powered applications" status="BUILDING" body="Building reliable applications where AI solves a real user problem, not just adds a feature." /></Reveal>
             </div>
             <Reveal delay={240}><div className="quote-block"><span>“</span><p>Build. Learn. Repeat.</p><small>— the process matters</small></div></Reveal>
           </div>
@@ -347,13 +347,12 @@ function App() {
   )
 }
 
-function ProgressCard({ title, status, progress, body }: { title: string; status: string; progress: number; body: string }) {
+function ProgressCard({ title, status, body }: { title: string; status: string; body: string }) {
   return (
     <article className="progress-card">
-      <div className="progress-head"><span>{status}</span><strong>{progress}%</strong></div>
+      <div className="progress-head"><span>{status}</span></div>
       <h3>{title}</h3><p>{body}</p>
-      <div className="progress-track"><i style={{ '--progress': `${progress}%` } as CSSProperties} /></div>
-      <small>{progress < 100 ? 'Work in progress' : 'Complete'}</small>
+      <small>Current focus</small>
     </article>
   )
 }
