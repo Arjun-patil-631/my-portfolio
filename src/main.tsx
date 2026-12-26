@@ -12,53 +12,26 @@ type Project = {
 }
 
 const projects: Project[] = [
-  {
-    title: 'Personal Gemini Journal',
-    kind: 'AI / Product',
-    description:
-      'A privacy-focused journaling product exploring secure personal data, AI-assisted reflection, and a calm writing experience.',
-    tags: ['React', 'Firebase', 'Gemini'],
-    featured: true,
-    href: 'https://github.com/Arjun-patil-631/1M1B-AI-for-Sustainability-Virtual-Internship'
-  },
-  {
-    title: 'Modiqo Playoffs 2026',
-    kind: 'AI Agents / Workflow',
-    description:
-      'Exploring how successful AI-agent workflows can be turned into reusable, inspectable procedures using Modiqo Rote.',
-    tags: ['AI Agents', 'Automation', 'Rote'],
-    href: 'https://github.com/Arjun-patil-631/modiqo-playoffs-2026',
-  },
-  {
-    title: 'Car Rental Management System',
-    kind: 'Database',
-    description:
-      'A relational database project designed around vehicles, categories, customers, rentals, and real-world SQL workflows.',
-    tags: ['MySQL', 'SQL', 'DBMS'],
-
-  },
-  {
-    title: 'DSA Daily',
-    kind: 'Learning / DSA',
-    description:
-      'A public coding trail built around consistency, problem solving, and learning by solving problems regularly.',
-    tags: ['Python', 'DSA', 'LeetCode'],
-    href: 'https://github.com/Arjun-patil-631/dsa-daily',
-  },
+  { title: 'EduPath', kind: 'Adaptive AI / EdTech', description: 'An adaptive career-preparation platform that identifies skill gaps, creates practical challenges, and updates a learner’s roadmap using demonstrated progress.', tags: ['AI Integration', 'React', 'FastAPI', 'Python'], featured: true, href: 'https://github.com/Arjun-patil-631/EduPath-Personalized-Learning-Skill-Gap-Agent' },
+  { title: 'HireIQ', kind: 'AI / Product', description: 'A collaborative project where I contributed to AI integration and testing as part of the product development effort.', tags: ['AI Integration', 'Testing'], href: 'https://github.com/Arjun-patil-631/hireIQ' },
+  { title: 'TaskPilot', kind: 'Software / Productivity', description: 'A team project where I contributed to AI integration and testing while helping improve the product experience.', tags: ['AI Integration', 'Testing'], href: 'https://github.com/Arjun-patil-631/TaskPilot' },
+  { title: 'LearnMesh', kind: 'AI / Learning', description: 'A collaborative learning-focused project where I worked on AI integration and testing.', tags: ['AI', 'Learning', 'Testing'], href: 'https://github.com/Arjun-patil-631/LearnMesh' },
+  { title: 'FlagTripwire', kind: 'Developer Tools', description: 'A project contribution published in the Toggle-wars repository. Explore the implementation on GitHub.', tags: ['Development', 'GitHub'], href: 'https://github.com/Arjun-patil-631/Toggle-wars' },
+  { title: 'Modiqo Rote Plays', kind: 'AI Agents / Workflow', description: 'Exploring reusable AI-agent workflows and structured procedures through the Modiqo Rote ecosystem.', tags: ['AI Agents', 'Automation'], href: 'https://github.com/Arjun-patil-631/modiqo-playoffs-2026' },
 ]
 
 const skills = [
-  { icon: '</>', title: 'Languages', items: ['C', 'Java', 'Python', 'JavaScript', 'SQL'] },
-  { icon: '⌘', title: 'Development', items: ['HTML', 'CSS', 'React', 'Firebase'] },
-  { icon: '◌', title: 'AI / Data', items: ['AI / ML', 'Data Science', 'Python'] },
-  { icon: '↗', title: 'Tools', items: ['Git', 'GitHub', 'VS Code'] },
+  { icon: '</>', title: 'Programming', items: ['Java', 'Python', 'C', 'JavaScript', 'SQL'] },
+  { icon: '⌘', title: 'Web & Backend', items: ['React', 'TypeScript', 'HTML', 'CSS', 'FastAPI'] },
+  { icon: '◌', title: 'AI & Data', items: ['AI / ML', 'Generative AI', 'Gemini', 'API Integration'] },
+  { icon: '↗', title: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'MySQL'] },
 ]
 
 const journey = [
-  { marker: '01', label: 'FOUNDATIONS', title: 'Started the B.Tech journey', body: 'Learning the fundamentals of programming, computer science, and AI/ML.' },
-  { marker: '02', label: 'CONSISTENCY', title: 'Built a DSA habit', body: 'Turned problem solving into a repeatable practice instead of a one-time goal.' },
-  { marker: '03', label: 'EXPERIENCE', title: 'Explored AI/ML in practice', body: 'Worked through internship and workshop experiences while continuing to build.' },
-  { marker: '04', label: 'BUILDING', title: 'Turning ideas into products', body: 'Projects are getting bigger, more practical, and closer to things people could actually use.' },
+  { marker: '01', label: 'FOUNDATIONS', title: 'B.Tech in CSE (AI & ML)', body: 'Building a strong foundation in computer science, programming, data structures, and artificial intelligence.' },
+  { marker: '02', label: 'CONSISTENCY', title: 'Making problem solving a habit', body: 'Practising DSA consistently, learning patterns, and improving through hands-on coding.' },
+  { marker: '03', label: 'BUILDING', title: 'Collaborative product development', body: 'Contributing to projects including EduPath, HireIQ, TaskPilot, LearnMesh, FlagTripwire, and Modiqo Rote Plays.' },
+  { marker: '04', label: 'COMMUNITY', title: 'Google Student Ambassador', body: 'Hosted a product trail for 70+ participants, held one-to-one product understanding sessions with 50 students, and created product-focused content.' },
 ]
 
 function Reveal({ children, className = '', delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
@@ -216,8 +189,8 @@ function App() {
             <Reveal>
               <div className="eyebrow"><span className="pulse-dot" /> Hey, I’m</div>
               <h1>Arjun <span>Patil</span></h1>
-              <p className="role">AI/ML Student <i>·</i> Developer <i>·</i> Builder</p>
-              <p className="hero-text">I enjoy figuring out how things work, solving problems through code, and turning ideas into things people can actually use.</p>
+              <p className="role">AI/ML Enthusiast <i>·</i> Software Developer <i>·</i> Builder</p>
+              <p className="hero-text">I build, experiment, and learn at the intersection of software development and AI. I enjoy solving problems, integrating intelligent features, and turning ideas into useful products.</p>
               <div className="hero-actions">
                 <button className="btn primary" onClick={() => go('works')}>View My Work <span>→</span></button>
                 <a className="btn ghost" href="https://github.com/Arjun-patil-631" target="_blank" rel="noreferrer">GitHub ↗</a>
@@ -252,7 +225,7 @@ function App() {
             <Reveal delay={100}><div className="brain-mark" aria-hidden="true"><span>⌁</span><small>AI</small></div></Reveal>
           </div>
           <Reveal className="about-layout" delay={100}>
-            <p className="lead">I’m a B.Tech AI/ML student who learns mostly by experimenting — making something, breaking it, understanding why, and building it better.</p>
+            <p className="lead">I’m pursuing B.Tech in Computer Science and Engineering (AI & ML). I learn best by building things, collaborating with teams, and understanding how technology can solve real problems.</p>
             <div className="about-cards">
               {[
                 ['01', 'Student', 'Learning the foundations and going beyond the syllabus.'],
@@ -271,7 +244,7 @@ function App() {
         <section id="works" className="section container projects">
           <Reveal><div className="section-label">02 / WORKS <span className="brackets">&lt; / &gt;</span></div></Reveal>
           <div className="section-heading-row projects-head">
-            <Reveal><div><h2>Works that matter<span>.</span></h2><p>Not everything I’ve coded — just the things worth talking about.</p></div></Reveal>
+            <Reveal><div><h2>Projects & contributions<span>.</span></h2><p>A selection of collaborative builds, experiments, and things I’ve helped bring to life.</p></div></Reveal>
             <Reveal delay={100}><div className="scribble-arrow">ideas → <span>build</span> → learn</div></Reveal>
           </div>
           <div className="project-grid">
@@ -321,7 +294,7 @@ function App() {
 
         <section id="skills" className="section container skills">
           <Reveal><div className="section-label">04 / SKILLS</div></Reveal>
-          <Reveal delay={70}><div className="section-heading"><h2>Things I work with<span>.</span></h2><p>Tools I’m using now — and a few I’m still growing into.</p></div></Reveal>
+          <Reveal delay={70}><div className="section-heading"><h2>Tools I use to build<span>.</span></h2><p>A practical toolkit that keeps growing with every project.</p></div></Reveal>
           <div className="skills-grid">
             {skills.map((skill, i) => (
               <Reveal key={skill.title} delay={i * 70}>
@@ -333,7 +306,7 @@ function App() {
               </Reveal>
             ))}
           </div>
-          <Reveal delay={120}><div className="explore"><span>Currently exploring</span><b>APIs</b><b>Full-stack</b><b>Product Development</b></div></Reveal>
+          <Reveal delay={120}><div className="explore"><span>Currently focused on</span><b>DSA</b><b>AI-powered products</b><b>Full-stack development</b></div></Reveal>
         </section>
 
         <section id="next" className="next-section">
@@ -342,8 +315,8 @@ function App() {
             <Reveal><div className="section-label">05 / WHAT’S NEXT</div></Reveal>
             <Reveal delay={70}><div className="section-heading"><h2>Still becoming better<span>.</span></h2><p>I’m interested in what happens when learning turns into something people can actually use.</p></div></Reveal>
             <div className="next-grid">
-              <Reveal delay={100}><ProgressCard title="Personal Gemini Journal" status="IN DEVELOPMENT" progress={70} body="Building thoughtfully, with privacy and useful AI at the center." /></Reveal>
-              <Reveal delay={180}><ProgressCard title="Technive" status="COMING SOON" progress={30} body="A startup we’re building from the ground up. Not launched yet." /></Reveal>
+              <Reveal delay={100}><ProgressCard title="Open-source contributions" status="LEARNING IN PUBLIC" progress={0} body="Learning how established projects work and preparing to contribute useful, well-tested improvements." /></Reveal>
+              <Reveal delay={180}><ProgressCard title="AI-powered applications" status="BUILDING" progress={0} body="Building reliable applications where AI solves a real user problem, not just adds a feature." /></Reveal>
             </div>
             <Reveal delay={240}><div className="quote-block"><span>“</span><p>Build. Learn. Repeat.</p><small>— the process matters</small></div></Reveal>
           </div>
@@ -365,7 +338,7 @@ function App() {
 
       <footer className="footer">
         <div className="container footer-inner">
-          <div className="footer-brand"><b>AP</b><div><strong>Arjun Patil</strong><small>AI/ML Student · Developer · Builder</small></div></div>
+          <div className="footer-brand"><b>AP</b><div><strong>Arjun Patil</strong><small>AI/ML Student · Software Developer · Builder</small></div></div>
           <div className="footer-center">Still learning. Still building.</div>
           <div className="footer-quote">Build. Learn. Repeat.</div>
         </div>
