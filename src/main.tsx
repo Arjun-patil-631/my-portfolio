@@ -174,7 +174,7 @@ function App() {
                     : id[0].toUpperCase() + id.slice(1)}
               </button>
             ))}
-            <button className="resume" onClick={() => window.open('https://drive.google.com/file/d/1LRicABtRiwHcDJPXchtFb9R44cmVSocR/view?usp=sharing', '_blank')}>Resume <span>↗</span></button>
+            <button className="resume" onClick={() => window.open('https://drive.google.com/file/d/1-16mLatTd8jaHmIVlbakBsBLog0bGWY7/view?usp=sharing', '_blank')}>Resume <span>↗</span></button>
           </div>
         </nav>
       </header>
